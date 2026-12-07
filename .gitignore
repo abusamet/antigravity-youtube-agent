@@ -1,0 +1,27 @@
+# Secrets and credentials — never commit these.
+.env
+.env.*
+*.pem
+*.key
+credentials.json
+.youtube-credentials/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Node
+node_modules/
+
+# Antigravity / Gemini local state
+.gemini/
+.antigravity/
+
+# Logs and OS files
+*.log
+.DS_Store
+
+# Local reference copy of the upstream repo (research only, not part of the plugin)
+upstream/

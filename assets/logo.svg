@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <!-- Original logo for the YouTube Agent Antigravity plugin: a red
+       rounded square with a white play triangle. Drawn by hand for this
+       plugin; not copied from any brand asset. -->
+  <rect x="6" y="6" width="116" height="116" rx="26" fill="#E62117"/>
+  <polygon points="52,40 52,88 92,64" fill="#FFFFFF"/>
+</svg>
